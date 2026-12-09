@@ -1,5 +1,7 @@
 # Genus-wide genome mining of *Micromonospora*
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25013528.svg)](https://doi.org/10.5281/zenodo.25013528)
+
 Code and analysis workflow for a genus-wide survey of biosynthetic gene clusters (BGCs) in 1,308 *Micromonospora* genomes (CheckM2 completeness ≥ 90% and contamination ≤ 5%), with BGC-level quality control that accounts for assembly fragmentation.
 
 > **Status:** analyses complete; the scripts reproduce the results reported in the manuscript. Tool versions used are given in the Methods and pinned in the install cells where the package manager allows it.
@@ -110,7 +112,7 @@ See `data/README.md` for the expected folder layout and the glossary of Portugue
 
 ## Citation
 
-If you use this code, please cite the repository (see `CITATION.cff`) and the tools listed above. The associated manuscript is in preparation.
+If you use this code, please cite the archived release, https://doi.org/10.5281/zenodo.25013528 (see also `CITATION.cff`), and the tools listed above. The associated manuscript has been submitted for publication.
 
 ## License
 
