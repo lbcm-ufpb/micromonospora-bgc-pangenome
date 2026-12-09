@@ -112,7 +112,7 @@ See `data/README.md` for the expected folder layout and the glossary of Portugue
 
 ## Citation
 
-If you use this code, please cite the archived release, https://doi.org/10.5281/zenodo.25013528 (see also `CITATION.cff`), and the tools listed above. The associated manuscript has been submitted for publication.
+If you use this code, please cite the archived release, https://doi.org/10.5281/zenodo.25013528 (see also `CITATION.cff`), and the tools listed above. The associated article will be linked here once published.
 
 ## License
 
