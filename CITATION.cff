@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Genus-wide genome mining of Micromonospora: code and workflow"
+abstract: >-
+  Scripts and notebooks for a genus-wide survey of biosynthetic gene clusters (BGCs) in 1,308
+  Micromonospora genomes: genome selection and quality control, BGC detection with
+  antiSMASH, gene cluster families with BiG-SLiCE and BiG-SCAPE, phylogenomics and phylogenetic
+  signal, chromosomal position relative to oriC, known chemistry, synteny and the supplementary tables.
+type: software
+authors:
+  - given-names: "André Luiz Leocádio de Souza"
+    family-names: "Matos"
+    orcid: "https://orcid.org/0009-0002-2303-2278"
+    affiliation: "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+  - given-names: "Anne Caroline Ribeiro"
+    family-names: "Portela"
+    orcid: "https://orcid.org/0000-0002-1004-7959"
+    affiliation: "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+  - given-names: "Marina Lobato"
+    family-names: "Garcia"
+    orcid: "https://orcid.org/0009-0004-4936-3678"
+    affiliation: "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+  - given-names: "Thaís Myrelle Almeida"
+    name-particle: "da"
+    family-names: "Silva"
+    orcid: "https://orcid.org/0009-0008-4622-4268"
+    affiliation: "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+  - given-names: "Maria Luiza Santos"
+    family-names: "Tomaz"
+    orcid: "https://orcid.org/0009-0001-0275-2535"
+    affiliation: "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+  - given-names: "Jorhanna Isabelle de Brito Gomes"
+    family-names: "Diniz"
+    orcid: "https://orcid.org/0000-0002-3592-7530"
+    affiliation: "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+  - given-names: "Demetrius Antonio Machado"
+    name-particle: "de"
+    family-names: "Araújo"
+    orcid: "https://orcid.org/0000-0001-7320-7203"
+    affiliation: "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+keywords:
+  - Micromonospora
+  - genome mining
+  - biosynthetic gene clusters
+  - pangenome
+  - antiSMASH
+  - BiG-SCAPE
+license: MIT
+version: 1.0.0
+date-released: 2026-12-08
+repository-code: "https://github.com/lbcm-ufpb/micromonospora-bgc-pangenome"

@@ -1,0 +1,10 @@
+# large data and tool outputs live on Google Drive / Zenodo
+*.zip
+*.tar.gz
+*.fasta
+*.fna
+*.gbff
+*.gbk
+db/
+.ipynb_checkpoints/
+__pycache__/
