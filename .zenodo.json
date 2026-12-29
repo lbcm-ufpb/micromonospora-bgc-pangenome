@@ -1,0 +1,68 @@
+{
+  "title": "Genus-wide genome mining of Micromonospora: code, workflow and derived data",
+  "description": "<p>Code, analysis workflow and derived data for a genus-wide survey of biosynthetic gene clusters (BGCs) in 1,308 <em>Micromonospora</em> genomes delimited by genome-based taxonomy (GTDB R11-RS232), with BGC-level quality control that accounts for assembly fragmentation.</p><p>The record holds the scripts and notebooks that produced the results, together with the derived data underlying the figures, tables and reported statistics: genome, taxonomy and quality tables; antiSMASH region tables and the region GenBank archive; BiG-SCAPE gene cluster families, closest MIBiG references and the similarity network; the concatenated alignment and the phylogenomic trees; phylogenetic-signal and robustness tables; chromosomal positions relative to the origin of replication; synteny comparisons; and the prioritised gene cluster families. <code>data/DEPOSIT_MANIFEST.md</code> maps every deposited file to the table or figure it supports.</p><p>Input genomes are public NCBI assemblies and are not redeposited; their accessions are listed in <code>data/micromonospora_genome_accessions.txt</code>. Results depend on MIBiG 4.0 and the Natural Products Atlas version 2024_09 (accessed 26 October 2026).</p><p>Code is released under the MIT licence (see <code>LICENSE</code>); the record as a whole, including the data files, is released under CC BY 4.0.</p>",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Matos, André Luiz Leocádio de Souza",
+      "orcid": "0009-0002-2303-2278",
+      "affiliation": "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+    },
+    {
+      "name": "Portela, Anne Caroline Ribeiro",
+      "orcid": "0000-0002-1004-7959",
+      "affiliation": "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+    },
+    {
+      "name": "Garcia, Marina Lobato",
+      "orcid": "0009-0004-4936-3678",
+      "affiliation": "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+    },
+    {
+      "name": "Silva, Thaís Myrelle Almeida da",
+      "orcid": "0009-0008-4622-4268",
+      "affiliation": "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+    },
+    {
+      "name": "Tomaz, Maria Luiza Santos",
+      "orcid": "0009-0001-0275-2535",
+      "affiliation": "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+    },
+    {
+      "name": "Diniz, Jorhanna Isabelle de Brito Gomes",
+      "orcid": "0000-0002-3592-7530",
+      "affiliation": "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+    },
+    {
+      "name": "Araújo, Demetrius Antonio Machado de",
+      "orcid": "0000-0001-7320-7203",
+      "affiliation": "Laboratório de Biotecnologia Celular e Molecular, Centro de Biotecnologia (CBiotec), Universidade Federal da Paraíba, João Pessoa, Brazil"
+    }
+  ],
+  "keywords": [
+    "Micromonospora",
+    "Actinomycetota",
+    "genome mining",
+    "biosynthetic gene clusters",
+    "gene cluster families",
+    "pangenome",
+    "phylogenomics",
+    "chromosome architecture",
+    "assembly quality",
+    "antiSMASH",
+    "BiG-SCAPE",
+    "natural products"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/lbcm-ufpb/micromonospora-bgc-pangenome",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "version": "2.0.0"
+}
