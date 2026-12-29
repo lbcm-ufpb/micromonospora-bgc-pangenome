@@ -50,6 +50,6 @@ keywords:
   - antiSMASH
   - BiG-SCAPE
 license: MIT
-version: 1.0.2
+version: 1.0.1
 date-released: 2026-12-29
 repository-code: "https://github.com/lbcm-ufpb/micromonospora-bgc-pangenome"

@@ -3,26 +3,6 @@
 All notable changes to this repository are documented here. Versions follow the
 releases archived on Zenodo.
 
-## [1.0.2] — 2026-12-29
-
-A documentation-only release. No script was modified and no analysis was re-run.
-
-The antiSMASH region GenBank archive (~1.04 GB) was dropped from the Zenodo
-record, because uploading it proved impractical and everything the article
-reports about those regions is already in the deposited region tables. The
-remaining data files were renumbered to a continuous 01–32, so the deposit has
-no gap where that file used to sit.
-
-### Changed
-- `data/DEPOSIT_MANIFEST.md`: renumbered to 01–32, with every internal
-  cross-reference updated. The GenBank archive moved from the file table to
-  "Not deposited", alongside the BiG-SCAPE run directory, with the note that it
-  is regenerable from the assemblies in `01`. A short "Code" section records the
-  repository snapshot that ships in the same record.
-- `README.md`, "Data": the deposit holds 32 data files, and the region GenBank
-  archive is no longer listed among them.
-- `CITATION.cff`: version and release date.
-
 ## [1.0.1] — 2026-12-29
 
 The release that accompanies the submission of the manuscript. From this version
@@ -34,8 +14,10 @@ major one: no script was modified and no analysis was re-run. What changed is th
 documentation and the contents of the archived record.
 
 ### Added
-- `data/DEPOSIT_MANIFEST.md`: the 33 deposited data files, each mapped to the
-  table or figure it supports and to its internal (Portuguese) file name.
+- `data/DEPOSIT_MANIFEST.md`: the 32 deposited data files, numbered 01-32 in
+  analysis order, each mapped to the table or figure it supports and to its
+  internal (Portuguese) file name. It also records what is deliberately not
+  deposited and how to regenerate it.
 - `.zenodo.json`: deposit metadata (title, authors, licence, related
   identifiers), so a release does not inherit stale metadata.
 - `CHANGELOG.md` (this file).
@@ -56,6 +38,11 @@ documentation and the contents of the archived record.
   genomes.
 
 ### Notes
+- The antiSMASH region GenBank archive (~1.04 GB) is **not** deposited. It is
+  regenerable from the assemblies in `01_genome_master_table.tsv` with the
+  antiSMASH settings in Supplementary Methods S1, and everything the article
+  reports about those regions is already in the deposited region tables
+  (`05` and `06`). It is listed under "Not deposited" in the manifest.
 - The archived record is typed as a dataset and released under CC BY 4.0, since
   its bulk is now derived data and it is the deposit the article points to for
   its research data. The MIT licence continues to apply to the code inside it.
