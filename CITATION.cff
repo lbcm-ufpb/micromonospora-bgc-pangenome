@@ -1,11 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "Genus-wide genome mining of Micromonospora: code and workflow"
+title: "Genus-wide genome mining of Micromonospora: code, workflow and derived data"
 abstract: >-
   Scripts and notebooks for a genus-wide survey of biosynthetic gene clusters (BGCs) in 1,308
   Micromonospora genomes: genome selection and quality control, BGC detection with
   antiSMASH, gene cluster families with BiG-SLiCE and BiG-SCAPE, phylogenomics and phylogenetic
   signal, chromosomal position relative to oriC, known chemistry, synteny and the supplementary tables.
+  From version 1.0.1 the archived record also holds the derived data underlying the figures, tables and
+  reported statistics; data/DEPOSIT_MANIFEST.md maps each deposited file to what it supports. Input genomes
+  are public NCBI assemblies and are not redeposited. Code is released under the MIT licence; the archived
+  record as a whole, including the data files, is released under CC BY 4.0.
 type: software
 authors:
   - given-names: "André Luiz Leocádio de Souza"
@@ -46,6 +50,6 @@ keywords:
   - antiSMASH
   - BiG-SCAPE
 license: MIT
-version: 1.0.0
-date-released: 2026-12-08
+version: 1.0.1
+date-released: 2026-12-29
 repository-code: "https://github.com/lbcm-ufpb/micromonospora-bgc-pangenome"
