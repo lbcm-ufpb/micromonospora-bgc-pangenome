@@ -87,8 +87,8 @@ These choices are tested in the data rather than assumed; the notebook reproduce
 - **No MIMAG rRNA/tRNA filter.** 1,255 of 1,308 genomes (96%) carry all three rRNA genes, and their absence does not change the number of complete BGCs once contiguity is accounted for (quasi-Poisson model, z = −0.7). rRNA presence is kept as a descriptive variable.
 - **Redundancy is handled, not removed.** Species-level analyses count each working species (95% ANI) once. Per-genome statistics were recomputed with dRep weights (1/n per 99.5% ANI cluster) and as species means: weights change them by ≤ 5.6%, and in the high-contiguity set (230 genomes, 220 lineages) by < 2%.
 - **Assembly quality is handled at the BGC level.** 38.8% of all regions sit on a contig edge. That fraction falls continuously with N50 and only reaches ~0 in complete assemblies, so no N50 threshold makes a fragmented genome safe for per-genome BGC counts. Within the same species (59 species), fragmented genomes (> 100 contigs) report more regions (26.2 vs. 22.2; 53/59 species) but far fewer complete ones (8.7 vs. 22.0; 59/59 species) than highly contiguous drafts (≤ 13 contigs); sign tests p < 10⁻⁹.
-- **The contig threshold is estimated from the data.** A segmented (hinge) regression of the per-genome contig-edge fraction on log10(contigs) places the breakpoint at 13 contigs (95% bootstrap CI 12–14): below it, ~0.6% of BGCs sit on contig edges; above it, the fraction rises steeply. Results are insensitive to thresholds between 5 and 15 contigs.
-- **Analysis sets are defined by assembly level.** *Closed* (NCBI Complete Genome or Chromosome; 142 genomes, 86 species) for chromosomal position; the *high-contiguity set* (closed genomes plus drafts with ≤ 13 contigs; 230 genomes, 121 species; 1.6% contig-edge BGCs in highly contiguous drafts) for per-genome BGC counts and class-level statements; all genomes for the GCF catalogue, with fragment-only families reported separately.
+- **The contig threshold is estimated from the data.** A segmented (hinge) regression of the per-genome contig-edge fraction on log10(contigs) places the breakpoint at 13 contigs (95% bootstrap CI 12–14): at or below it, 0.8% of regions sit on contig edges (41 of 4,958 in the 230 high-contiguity genomes, and none at all in 204 of them); above it, the fraction rises steeply. Results are insensitive to thresholds between 5 and 15 contigs.
+- **Analysis sets are defined by assembly level.** *Closed* (NCBI Complete Genome or Chromosome; 142 genomes, 86 species) for chromosomal position; the *high-contiguity set* (closed genomes plus drafts with ≤ 13 contigs; 230 genomes, 121 species; 1.6% contig-edge regions in the highly contiguous drafts alone, 0.3% in the closed genomes) for per-genome BGC counts and class-level statements; all genomes for the GCF catalogue, with fragment-only families reported separately.
 - **The GCF catalogue is inflated by fragments.** Of 3,868 BiG-SLiCE GCFs, 1,425 (37%) contain only contig-edge fragments; the share reaches 54–56% for NRPS and PKS. Only GCFs with at least one complete BGC are counted as supported families.
 - **The biosynthetic pangenome is open and largely uncharacterised.** In the high-contiguity set (BiG-SCAPE, cutoff 0.3), 1,640 GCFs were found, 78% of them in a single species and only 2.3% linked to a MIBiG BGC; accumulation curves give Heaps' exponents of 0.74–0.81, also when only complete BGCs or a single genome per species are counted (script 26).
 - **Sampling effort is controlled.** Species with more genomes accumulate more GCFs (ρ ≈ 0.5), so phylogenetic signal was re-tested with presence measured in one genome per species, and the isolation–novelty relationship was fitted by PGLS with the number of genomes as a covariate (script 26).
@@ -96,24 +96,38 @@ These choices are tested in the data rather than assumed; the notebook reproduce
 
 ## Data
 
-The accessions of the 1,308 genomes analysed are in `data/micromonospora_genome_accessions.txt`, so the dataset can be downloaded again from NCBI. Large intermediate files are not stored in this repository. The following will be deposited on Zenodo with the release that accompanies the publication:
+The accessions of the 1,308 genomes analysed are in `data/micromonospora_genome_accessions.txt`, so the dataset can be downloaded again from NCBI. Large intermediate files are not kept in this repository: from release 1.0.1 they are archived on Zenodo **in the same record as this code**, so a single DOI covers both.
 
-- CheckM2, GTDB-Tk, dRep, Bakta-summary and NCBI-metadata tables;
-- antiSMASH region and genome summaries, MIBiG-hit table and region GenBank archive;
-- the master genome table (`tabela_mestre_genomas.tsv`) with the analysis-set flags.
+The deposit holds 33 data files, numbered in analysis order:
 
-See `data/README.md` for the expected folder layout and the glossary of Portuguese names.
+- genome, taxonomy and assembly-quality tables (CheckM2, GTDB-Tk, dRep, master genome table with the analysis-set flags);
+- antiSMASH region tables and the archive of region GenBank files;
+- BiG-SCAPE gene cluster families, closest MIBiG references, and the similarity network as node/edge tables and GraphML;
+- the concatenated alignment of the 138 single-copy genes and the phylogenomic trees;
+- phylogenetic-signal and robustness tables;
+- chromosomal positions relative to the origin of replication;
+- synteny comparisons between species;
+- the prioritised gene cluster families.
+
+`data/DEPOSIT_MANIFEST.md` maps every deposited file to the table or figure it supports and to the internal name the scripts use. `data/README.md` has the expected folder layout and the glossary of Portuguese file and column names.
 
 ## Reproducing the figures
 
-1. Place the input tables in the Google Drive folder `micromonospora_genome_mining/` with the layout described in `data/README.md` (or download them from Zenodo).
+1. Place the input tables in the Google Drive folder `micromonospora_genome_mining/` with the layout described in `data/README.md`. They can be downloaded from the Zenodo record; `data/DEPOSIT_MANIFEST.md` gives the internal file name each deposited file should be restored to.
 2. Open `notebooks/fig_assembly_quality_bgcs.ipynb` in Colab and run all cells.
 3. Figure 1 (`Fig_assembly_quality_BGCs`) and Fig. S2 (`FigS_assembly_quality`, panels A–E), English labels, are written to `04_Quality/figures/` as PNG (300 dpi) and PDF.
 
 ## Citation
 
-If you use this code, please cite the archived release, https://doi.org/10.5281/zenodo.25013528 (see also `CITATION.cff`), and the tools listed above. The associated article will be linked here once published.
+If you use this code or the deposited data, please cite the archived record (see also `CITATION.cff`) and the tools listed above. Cite the concept DOI, which always resolves to the most recent version:
+
+<!-- TODO before release: replace with the concept ("all versions") DOI shown in the Versions box of the Zenodo record, here and in the badge above. -->
+
+- Concept DOI (all versions): `10.5281/zenodo.CONCEPT`
+- Version 1.0.0, code only: https://doi.org/10.5281/zenodo.25013528
+
+The associated article will be linked here once published.
 
 ## License
 
-Code: MIT (see `LICENSE`). Genome data are from NCBI and remain subject to their original terms.
+Code: MIT (see `LICENSE`). The archived record as a whole, including the deposited data files, is released under CC BY 4.0; the MIT licence continues to apply to the code inside it. Genome assemblies are from NCBI and remain subject to their original terms, as do the MIBiG and Natural Products Atlas records used as references.
