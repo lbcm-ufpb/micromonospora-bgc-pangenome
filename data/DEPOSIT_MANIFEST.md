@@ -27,83 +27,95 @@ the tables, column names are in Portuguese; `data/README.md` has the glossary.
 |---|---|---|---|
 | `05_antismash_regions_per_genome_summary.tsv` | script 8 | `resumo_antismash_regioes.tsv` | Per-genome region counts behind Fig. 1 and Fig. S2 |
 | `06_antismash_regions_with_knownclusterblast_hits.tsv` | script 10 | `regioes_antismash_mibig.tsv` | The 31,623 regions, the 38.8% contig-edge fraction, the per-class fractions, the 12.44% with qualifying hits, Fig. 5A, Table S6 |
-| `07_antismash_region_genbank_files.tar.gz` | script 10 | `regioes_antismash_gbk.tar.gz` | Re-running BiG-SCAPE or BiG-SLiCE independently, and inspecting any individual BGC (1.04 GB) |
 
 ## Gene cluster families and similarity network
 
 | Deposited as | Produced by | Internal name | Lets you check |
 |---|---|---|---|
-| `08_bigscape_gene_cluster_families.tsv` | script 12 | `bigscape_familias.tsv` | The 1,640 GCFs, the 78% found in a single species, the accumulation curves |
-| `09_bigscape_closest_mibig_reference.tsv` | script 12 | `bigscape_mibig_mais_proximo.tsv` | Fig. 2A, the 10.3% and 33.9% figures, the 2.3% of GCFs containing a MIBiG entry |
-| `10_bgc_network_nodes_cutoff030.tsv` | script 15 | `rede_bgcs_c030_nos.tsv` | Fig. S6 node attributes |
-| `11_bgc_network_edges_cutoff030.tsv` | script 15 | `rede_bgcs_c030_arestas.tsv` | Fig. S6 and the component counts |
-| `12_bgc_similarity_network_cutoff030.graphml` | script 15 | `rede_bgcs_c030.graphml` | The same network in Cytoscape or Gephi |
-| `13_network_core_components.tsv` | script 15 | `rede_nucleo_componentes.tsv` | The nine core components C1–C9 and their prevalence |
+| `07_bigscape_gene_cluster_families.tsv` | script 12 | `bigscape_familias.tsv` | The 1,640 GCFs, the 78% found in a single species, the accumulation curves |
+| `08_bigscape_closest_mibig_reference.tsv` | script 12 | `bigscape_mibig_mais_proximo.tsv` | Fig. 2A, the 10.3% and 33.9% figures, the 2.3% of GCFs containing a MIBiG entry |
+| `09_bgc_network_nodes_cutoff030.tsv` | script 15 | `rede_bgcs_c030_nos.tsv` | Fig. S6 node attributes |
+| `10_bgc_network_edges_cutoff030.tsv` | script 15 | `rede_bgcs_c030_arestas.tsv` | Fig. S6 and the component counts |
+| `11_bgc_similarity_network_cutoff030.graphml` | script 15 | `rede_bgcs_c030.graphml` | The same network in Cytoscape or Gephi |
+| `12_network_core_components.tsv` | script 15 | `rede_nucleo_componentes.tsv` | The nine core components C1–C9 and their prevalence |
 
 ## Phylogenomics
 
 | Deposited as | Produced by | Internal name | Lets you check |
 |---|---|---|---|
-| `14_concatenated_alignment_138_single_copy_genes.faa` | script 13 | `alinhamento_representantes.faa` | The 30,561-site alignment behind the species tree |
-| `15_iqtree_species_tree_report.iqtree` | script 13 | `especies_mfp.iqtree` | Model selection and support summaries (Supplementary Methods S4) |
-| `16_species_tree_iqtree_ufboot.tre` | script 13 | `arvore_especies_iqtree_ufboot.tre` | Fig. 3A |
-| `17_species_tree_iqtree_consensus.tre` | script 13 | `arvore_especies_iqtree_consenso.tre` | The Robinson–Foulds distance of 6 reported in S4 |
-| `18_all_genomes_tree_fasttree.tre` | script 13 | `arvore_todos_fasttree.tre` | The robustness checks in S5 |
+| `13_concatenated_alignment_138_single_copy_genes.faa` | script 13 | `alinhamento_representantes.faa` | The 30,561-site alignment behind the species tree |
+| `14_iqtree_species_tree_report.iqtree` | script 13 | `especies_mfp.iqtree` | Model selection and support summaries (Supplementary Methods S4) |
+| `15_species_tree_iqtree_ufboot.tre` | script 13 | `arvore_especies_iqtree_ufboot.tre` | Fig. 3A |
+| `16_species_tree_iqtree_consensus.tre` | script 13 | `arvore_especies_iqtree_consenso.tre` | The Robinson–Foulds distance of 6 reported in S4 |
+| `17_all_genomes_tree_fasttree.tre` | script 13 | `arvore_todos_fasttree.tre` | The robustness checks in S5 |
 
 ## Phylogenetic signal of GCF distribution
 
 | Deposited as | Produced by | Internal name | Lets you check |
 |---|---|---|---|
-| `19_gcf_phylogenetic_signal.tsv` | script 14 | `sinal_filogenetico_gcfs.tsv` | The 219 of 364 conserved GCFs, Fig. 3, Fig. S5A and S5B |
-| `20_species_pair_gcf_repertoire_similarity.tsv` | script 14 | `sinal_filogenetico_pares_especies.tsv` | The Mantel test and Fig. S5C |
-| `21_species_exclusive_gcfs_and_isolation.tsv` | script 14 | `sinal_filogenetico_novidade_especies.tsv` | Fig. S4A, Fig. S5D, Table S7 |
-| `22_phylogenetic_signal_robustness_summary.tsv` | script 26 | `sinal_filogenetico_robustez.tsv` | Fig. S4B and Supplementary Methods S5 |
-| `23_phylogenetic_signal_robustness_replicates.tsv` | script 26 | `sinal_filogenetico_robustez_replicas.tsv` | The per-replicate resampling results in Fig. S4B |
+| `18_gcf_phylogenetic_signal.tsv` | script 14 | `sinal_filogenetico_gcfs.tsv` | The 219 of 364 conserved GCFs, Fig. 3, Fig. S5A and S5B |
+| `19_species_pair_gcf_repertoire_similarity.tsv` | script 14 | `sinal_filogenetico_pares_especies.tsv` | The Mantel test and Fig. S5C |
+| `20_species_exclusive_gcfs_and_isolation.tsv` | script 14 | `sinal_filogenetico_novidade_especies.tsv` | Fig. S4A, Fig. S5D, Table S7 |
+| `21_phylogenetic_signal_robustness_summary.tsv` | script 26 | `sinal_filogenetico_robustez.tsv` | Fig. S4B and Supplementary Methods S5 |
+| `22_phylogenetic_signal_robustness_replicates.tsv` | script 26 | `sinal_filogenetico_robustez_replicas.tsv` | The per-replicate resampling results in Fig. S4B |
 
 ## Chromosomal architecture
 
 | Deposited as | Produced by | Internal name | Lets you check |
 |---|---|---|---|
-| `24_bgc_relative_position_from_oric.tsv` | script 17 | `bgcs_posicao_oriC.tsv` | Fig. 4, the Kolmogorov–Smirnov test, the within-genome positional comparisons, Fig. S7 |
-| `25_network_core_genomic_context.tsv` | script 17 | `nucleo_contexto_sintenia.tsv` | The fixed positions of components C1–C9 |
+| `23_bgc_relative_position_from_oric.tsv` | script 17 | `bgcs_posicao_oriC.tsv` | Fig. 4, the Kolmogorov–Smirnov test, the within-genome positional comparisons, Fig. S7 |
+| `24_network_core_genomic_context.tsv` | script 17 | `nucleo_contexto_sintenia.tsv` | The fixed positions of components C1–C9 |
 
 ## Synteny of BGCs shared between species
 
 | Deposited as | Produced by | Internal name | Lets you check |
 |---|---|---|---|
-| `26_synteny_genome_pairs.tsv` | script 24 | `sintenia_pares.tsv` | Table S9, the 169 counted pairs and the 60 / 31 / 20 / 58 classification |
-| `27_synteny_bgc_and_flank_extracts.tsv` | script 24 | `sintenia_recortes.tsv` | The extracts behind Fig. 6 and Fig. S8 |
-| `28_synteny_class_summary.tsv` | script 25 | `sintenia_resumo_classes.tsv` | The synteny percentages given in the Results |
-| `29_synteny_summary_per_compound.tsv` | script 25 | `sintenia_resumo_compostos.tsv` | The per-compound synteny counts |
+| `25_synteny_genome_pairs.tsv` | script 24 | `sintenia_pares.tsv` | Table S9, the 169 counted pairs and the 60 / 31 / 20 / 58 classification |
+| `26_synteny_bgc_and_flank_extracts.tsv` | script 24 | `sintenia_recortes.tsv` | The extracts behind Fig. 6 and Fig. S8 |
+| `27_synteny_class_summary.tsv` | script 25 | `sintenia_resumo_classes.tsv` | The synteny percentages given in the Results |
+| `28_synteny_summary_per_compound.tsv` | script 25 | `sintenia_resumo_compostos.tsv` | The per-compound synteny counts |
 
 ## Prioritised GCFs and known chemistry
 
 | Deposited as | Produced by | Internal name | Lets you check |
 |---|---|---|---|
-| `30_prioritised_gcf_candidates.tsv` | script 18 | `candidatos_gcfs.tsv` | Table S5: the 389 prioritised GCFs with list, structural type and chromosomal position |
-| `31_prioritised_gcf_candidates_with_mibig_distance.tsv` | script 18 | `candidatos_com_distancia.tsv` | The maximum KnownClusterBlast similarity of 48% and the minimum MIBiG distance of 0.70 |
-| `32_mibig_npatlas_coverage_summary.tsv` | script 29 | `cobertura_mibig_npatlas.tsv` | The NP Atlas → MIBiG → detected funnel quoted in the Discussion |
-| `33_reference_compound_coverage_summary.tsv` | script 29 | `cobertura_referencias.tsv` | Coverage of reference compounds by the detected BGCs |
+| `29_prioritised_gcf_candidates.tsv` | script 18 | `candidatos_gcfs.tsv` | Table S5: the 389 prioritised GCFs with list, structural type and chromosomal position |
+| `30_prioritised_gcf_candidates_with_mibig_distance.tsv` | script 18 | `candidatos_com_distancia.tsv` | The maximum KnownClusterBlast similarity of 48% and the minimum MIBiG distance of 0.70 |
+| `31_mibig_npatlas_coverage_summary.tsv` | script 29 | `cobertura_mibig_npatlas.tsv` | The NP Atlas → MIBiG → detected funnel quoted in the Discussion |
+| `32_reference_compound_coverage_summary.tsv` | script 29 | `cobertura_referencias.tsv` | Coverage of reference compounds by the detected BGCs |
+
+## Code
+
+The deposit also carries `micromonospora-bgc-pangenome-1.0.1.zip`, a snapshot of
+this repository at tag `v1.0.1`.
 
 ## Reading the tables
 
-- In `30` and `31`, a KnownClusterBlast similarity of `0` means **no hit was
+- In `29` and `30`, a KnownClusterBlast similarity of `0` means **no hit was
   returned**, and a BiG-SCAPE distance of `1.0` means **no MIBiG neighbour was
   found**. These are sentinel values, not measurements.
-- Relative positions in `24` are defined only for closed chromosomes; draft
+- Relative positions in `23` are defined only for closed chromosomes; draft
   assemblies have no meaningful origin–terminus coordinate.
 - Compound-name matching against the NP Atlas is approximate (case, Greek letters
   and punctuation are normalised) and NP Atlas → MIBiG links are incomplete, so
-  the counts in `32` are approximate. This is stated in Supplementary Methods S6.
+  the counts in `31` are approximate. This is stated in Supplementary Methods S6.
 - Results depend on the reference database versions: **MIBiG 4.0** and
   **NP Atlas 2024_09** (accessed 26 October 2026). Later releases of either will
   give different counts.
 
 ## Not deposited
 
-- The full BiG-SCAPE run directory (~420 MB). It can be regenerated from
-  `07_antismash_region_genbank_files.tar.gz` with the parameters in
-  Supplementary Methods S1; the network itself is in files `10`–`12`.
+These intermediates are large and can be regenerated from what is deposited, so
+the record does not carry them:
+
+- The antiSMASH region GenBank files (~1.04 GB), internal name
+  `regioes_antismash_gbk.tar.gz`, produced by script 10. Regenerable from the
+  assemblies in `01` with the antiSMASH settings in Supplementary Methods S1.
+  Everything the article reports about those regions is tabulated in `05` and
+  `06`.
+- The full BiG-SCAPE run directory (~420 MB). It can be regenerated from the
+  region GenBank files with the parameters in Supplementary Methods S1; the
+  network itself is in files `09`–`11`.
 - Per-genome Bakta and antiSMASH archives. Regenerable from the public
   assemblies with scripts 7 and 8.
 - The GTDB-Tk reference MSA, which is an intermediate of the taxonomic

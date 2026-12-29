@@ -3,6 +3,26 @@
 All notable changes to this repository are documented here. Versions follow the
 releases archived on Zenodo.
 
+## [1.0.2] — 2026-12-29
+
+A documentation-only release. No script was modified and no analysis was re-run.
+
+The antiSMASH region GenBank archive (~1.04 GB) was dropped from the Zenodo
+record, because uploading it proved impractical and everything the article
+reports about those regions is already in the deposited region tables. The
+remaining data files were renumbered to a continuous 01–32, so the deposit has
+no gap where that file used to sit.
+
+### Changed
+- `data/DEPOSIT_MANIFEST.md`: renumbered to 01–32, with every internal
+  cross-reference updated. The GenBank archive moved from the file table to
+  "Not deposited", alongside the BiG-SCAPE run directory, with the note that it
+  is regenerable from the assemblies in `01`. A short "Code" section records the
+  repository snapshot that ships in the same record.
+- `README.md`, "Data": the deposit holds 32 data files, and the region GenBank
+  archive is no longer listed among them.
+- `CITATION.cff`: version and release date.
+
 ## [1.0.1] — 2026-12-29
 
 The release that accompanies the submission of the manuscript. From this version

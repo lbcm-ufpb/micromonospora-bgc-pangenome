@@ -98,10 +98,10 @@ These choices are tested in the data rather than assumed; the notebook reproduce
 
 The accessions of the 1,308 genomes analysed are in `data/micromonospora_genome_accessions.txt`, so the dataset can be downloaded again from NCBI. Large intermediate files are not kept in this repository: from release 1.0.1 they are archived on Zenodo **in the same record as this code**, so a single DOI covers both.
 
-The deposit holds 33 data files, numbered in analysis order:
+The deposit holds 32 data files, numbered in analysis order:
 
 - genome, taxonomy and assembly-quality tables (CheckM2, GTDB-Tk, dRep, master genome table with the analysis-set flags);
-- antiSMASH region tables and the archive of region GenBank files;
+- antiSMASH region tables;
 - BiG-SCAPE gene cluster families, closest MIBiG references, and the similarity network as node/edge tables and GraphML;
 - the concatenated alignment of the 138 single-copy genes and the phylogenomic trees;
 - phylogenetic-signal and robustness tables;
